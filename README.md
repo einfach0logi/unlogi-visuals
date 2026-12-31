@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/37051823/README.md)
+[README (1).md](https://github.com/user-attachments/files/37052028/README.1.md)
 # ✦ unlogi Visuals
 
 A client-side Fabric mod for **Minecraft 1.21.11** that lets you build your own PvP texture pack in-game. Browse the textures from your resource packs, pick the ones you like and apply them as one pack.
@@ -18,6 +18,10 @@ A client-side Fabric mod for **Minecraft 1.21.11** that lets you build your own 
 - **Totem, Apple and Shield Size:** resize them with a live preview
 - **Side Shield:** moves your shield aside while you block
 - **Crystal Glint:** adjustable glow for End Crystals
+
+### Effects
+- **Hit Effects:** Spark Burst, Pulse Ring, Slash, Stars or Impact Flash when you hit someone, with adjustable color, size and duration; the red hurt tint can be turned off
+- **Kill Effects:** Shockwave, Lightning, Light Pillar, Soul Rise, Tornado or Shatter
 
 ### Tools
 - **Invsee:** bind a key that runs `/invsee {name}` on the player you are looking at, and track items such as totems (the server must allow you to use the command)
